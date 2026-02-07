@@ -1,0 +1,67 @@
+/* ===== Pastel Theme ===== */
+body {
+    background-color: #fdf6f9;
+  }
+  
+  /* Card */
+  .card {
+    border-radius: 16px;
+    border: none;
+    background-color: #fffafc;
+  }
+  
+  /* Header */
+  .card-header {
+    background-color: #f7c6d9 !important; /* ชมพูพาสเทล */
+    color: #5a2a41 !important;
+    border-radius: 16px 16px 0 0;
+  }
+  
+  /* Input */
+  .form-control {
+    border-radius: 12px;
+    border: 1px solid #f3d1dc;
+  }
+  
+  .form-control:focus {
+    border-color: #f2a1c7;
+    box-shadow: 0 0 0 0.2rem rgba(242, 161, 199, 0.25);
+  }
+  
+  /* Error */
+  .form-control.is-invalid {
+    border-color: #f6a6b2;
+  }
+  
+  .invalid-feedback {
+    color: #d46a7e;
+  }
+  
+  /* Button */
+  .btn-primary {
+    background-color: #f2a1c7;
+    border-color: #f2a1c7;
+    border-radius: 12px;
+    color: #5a2a41;
+    font-weight: 600;
+  }
+  
+  .btn-primary:hover {
+    background-color: #ec8bb9;
+    border-color: #ec8bb9;
+    color: white;
+  }
+  
+  /* Disabled Button */
+  .btn-primary:disabled {
+    background-color: #f7c6d9;
+    border-color: #f7c6d9;
+    opacity: 0.6;
+  }
+  
+  /* Labels */
+  .form-label {
+    color: #7a3b57;
+    font-weight: 500;
+  }
+  
